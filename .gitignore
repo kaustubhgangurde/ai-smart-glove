@@ -1,0 +1,12 @@
+﻿build/
+.pio/
+*.o
+*.elf
+*.bin
+.vscode/
+.DS_Store
+__pycache__/
+*.pkl
+*.joblib
+venv/
+.env
