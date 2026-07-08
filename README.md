@@ -1,4 +1,7 @@
-﻿# AI-Enabled Smart Glove – Context-Aware Sign Language to Speech
+﻿<div align="center">
+  <img src="assets/banner.svg" alt="Project Banner" width="100%">
+</div>
+# AI-Enabled Smart Glove – Context-Aware Sign Language to Speech
 
 ![Prototype](images/Prototype.jpeg)
 
@@ -122,3 +125,4 @@ Team Members:
 - Joel Jaba Singh (12326171)
 - Kaustubh Vasant Gangurde (12404266)
 - Ather Ishfaq Lone (12326027)
+
